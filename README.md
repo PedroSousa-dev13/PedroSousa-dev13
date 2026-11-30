@@ -143,8 +143,8 @@
 
 ---
 
-### 🤖 [Configuração de Agentes de IA](https://github.com/PedroSousa-dev13/linked_in_auto)
-> Configurações portáteis para Zed, OpenCode e GitHub Copilot
+### 🤖 [linked_in_auto](https://github.com/PedroSousa-dev13/linked_in_auto)
+> Configuração portátil de agentes de IA para Zed, OpenCode e GitHub Copilot: reúne ficheiros `.rules`, `.opencode/` e `.github/` (agentes especializados, instruções e skills) para copiar para novos repositórios, com a skill "ponytail" ativa por defeito.
 
 ---
 

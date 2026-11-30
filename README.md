@@ -2,11 +2,11 @@
   <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="300"/>
 </p>
 
-# Olá, sou o Pedro Sousa 👋
+# Olá, sou o Pedro Sousa 👋 · [Meu Portfolio](https://pedrosousa-dev13.github.io/meu_portfolio/)
 
 ### Engenheiro Informático | Backend Developer | Portugal
 
-🔭 **Atualmente a trabalhar em:** [TelemetryCore API](https://github.com/PedroSousa-dev13/TelemetryCore-API) — API REST para gestão de sensores e leituras (FastAPI + PostgreSQL)
+🔭 **Último projeto concluído:** [API_Verifier](https://github.com/PedroSousa-dev13/API_Verifier) — Ferramenta para verificação de APIs
 🌱 **A aprender:** Java, FastAPI, Machine Learning
 💡 **Interesses:** Backend Development e futuramente Full-Stack Development, IA, Sistemas Distribuídos, Segurança
 

@@ -111,6 +111,19 @@
 
 ---
 
+### 🌐 [Meu Portfolio](https://github.com/PedroSousa-dev13/meu_portfolio)
+> Portfolio pessoal (Next.js, TypeScript, Tailwind) publicado em GitHub Pages
+
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+
+- Bilingue (PT/EN), tema blueprint, player de música
+- Conteúdo centralizado em `src/lib/data.ts`
+- Deploy automático via GitHub Actions
+
+---
+
 ## 🌐 Outros Projetos
 
 ### 🏢 [S&A Soluções Informáticas](https://github.com/PedroSousa-dev13/S-A_SolucoesInformaticas)
@@ -119,6 +132,18 @@
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+
+---
+
+### 🌐 [ENTRE-O-SER-O-PARECER](https://github.com/PedroSousa-dev13/ENTRE-O-SER-O-PARECER)
+> Landing page (projeto web)
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+
+---
+
+### 🤖 [Configuração de Agentes de IA](https://github.com/PedroSousa-dev13/linked_in_auto)
+> Configurações portáteis para Zed, OpenCode e GitHub Copilot
 
 ---
 

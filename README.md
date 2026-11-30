@@ -6,7 +6,7 @@
 
 ### Engenheiro Informático | Backend Developer | Portugal
 
-🔭 **Último projeto concluído:** [API_Verifier](https://github.com/PedroSousa-dev13/API_Verifier) — Ferramenta para verificação de APIs
+🔭 **Último projeto concluído:** [API_Verifier](https://github.com/PedroSousa-dev13/API_Verifier) — Ferramenta de validação de modelos LLM em plataformas com catálogos extensos: analisa quais os modelos respondem efetivamente e identifica os que estão listados mas não podem ser utilizados
 🌱 **A aprender:** Java, FastAPI, Machine Learning
 💡 **Interesses:** Backend Development e futuramente Full-Stack Development, IA, Sistemas Distribuídos, Segurança
 

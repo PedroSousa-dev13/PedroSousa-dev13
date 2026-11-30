@@ -176,9 +176,7 @@
 
 <div align="center">
 
-[![GitHub Streak](https://streak-stats.demolab.com?user=PedroSousa-dev13&theme=dark&locale=pt_BR&date_format=j%2Fn%2Fy)](https://streak-stats.demolab.com)
-
-[![GitHub Readme Streak Stats](https://github-readme-streak-stats.herokuapp.com/?user=PedroSousa-dev13&theme=dark)](https://github-readme-streak-stats.herokuapp.com)
+[![Total de Contribuições](https://streak-stats.demolab.com?user=PedroSousa-dev13&theme=dark&locale=pt_BR&hide_current_streak=true&hide_longest_streak=true)](https://streak-stats.demolab.com)
 
 [![GitHub Readme Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=PedroSousa-dev13&theme=react-dark&hide_border=true)](https://github-readme-activity-graph.vercel.app)
 

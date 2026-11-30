@@ -122,6 +122,20 @@
 
 ---
 
+### 🖥️ [API_Verifier](https://github.com/PedroSousa-dev13/API_Verifier)
+> App desktop em Rust (egui) que valida se modelos de IA de vários providers estão realmente a funcionar com a chave — não apenas listados em `/models`
+
+![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
+![egui](https://img.shields.io/badge/egui-ef4444?style=flat-square&logo=rust&logoColor=white)
+
+- Providers: NVIDIA NIM, OpenRouter, OpenAI, Anthropic e endpoints OpenAI-compatíveis
+- Probe com `max_tokens: 1`, concorrência configurável
+- Tabela com modelo | status | latência | erro
+- Histórico em SQLite + alertas desktop em mudanças de status
+- Exportação CSV/JSON
+
+---
+
 ## 🌐 Outros Projetos
 
 ### 🏢 [S&A Soluções Informáticas](https://pedrosousa-dev13.github.io/S-A_SolucoesInformaticas/)

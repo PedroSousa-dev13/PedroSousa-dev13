@@ -124,19 +124,22 @@
 
 ## 🌐 Outros Projetos
 
-### 🏢 [S&A Soluções Informáticas](https://github.com/PedroSousa-dev13/S-A_SolucoesInformaticas)
-> Site informativo estático para assistência técnica e serviços IT (publicado em GitHub Pages)
+### 🏢 [S&A Soluções Informáticas](https://pedrosousa-dev13.github.io/S-A_SolucoesInformaticas/)
+> Site informativo estático da S&A Soluções Informáticas: apresentação de serviços de assistência técnica, criação de websites e lojas online, com páginas de serviços, processo, contactos, FAQ e política de privacidade. Publicado em GitHub Pages, sem backend nem base de dados — os pedidos são feitos por email.
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
 
 ---
 
-### 🌐 [ENTRE-O-SER-O-PARECER](https://github.com/PedroSousa-dev13/ENTRE-O-SER-O-PARECER)
-> Landing page (projeto web)
+### 🌐 [ENTRE-O-SER-O-PARECER](https://pedrosousa-dev13.github.io/ENTRE-O-SER-O-PARECER/)
+> Experiência web interativa de paralaxe filosófica: uma viagem pelas camadas da consciência, com retratos de filósofos (Platão, Aristóteles, Descartes, Kant, Nietzsche, entre outros), citações, constelações interativas, efeitos visuais e música. Publicado em GitHub Pages.
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 
 ---
 

@@ -144,7 +144,12 @@
 ---
 
 ### 🤖 [linked_in_auto](https://github.com/PedroSousa-dev13/linked_in_auto)
-> Configuração portátil de agentes de IA para Zed, OpenCode e GitHub Copilot: reúne ficheiros `.rules`, `.opencode/` e `.github/` (agentes especializados, instruções e skills) para copiar para novos repositórios, com a skill "ponytail" ativa por defeito.
+> Configuração portátil de agentes de IA para Zed, OpenCode e GitHub Copilot: reúne ficheiros `.rules`, `.opencode/` e `.github/` (agentes especializados, instruções, skills e prompts) para copiar para novos repositórios, com a skill "ponytail" ativa por defeito em modo full. Inclui também configuração de servidores MCP (Playwright, REA), regras de desenvolvimento de software e agentes para planeamento, código, QA, revisão e UI.
+
+![Markdown](https://img.shields.io/badge/Markdown-000000?style=flat-square&logo=markdown&logoColor=white)
+![JSON](https://img.shields.io/badge/JSON-000000?style=flat-square&logo=json&logoColor=white)
+![YAML](https://img.shields.io/badge/YAML-CB171E?style=flat-square&logo=yaml&logoColor=white)
+![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white)
 
 ---
 

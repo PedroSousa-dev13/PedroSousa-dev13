@@ -51,34 +51,7 @@
 - Dashboard em tempo real com WebSocket (Socket.IO)
 - Deteção automática de anomalias com Isolation Forest
 - Simulador avançado com 8 perfis de motociclos
-- 131 commits | Projeto de Licenciatura UTAD
-
----
-
-### 🛡️ [LexGuard-AI](https://github.com/PedroSousa-dev13/LexGuard-AI)
-> Extensão de browser ultra-premium para proteção de privacidade com IA
-
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-
-- Sanitização automática de dados sensíveis (PII, financeiros, jurídicos)
-- Suporte global: Portugal, Brasil, USA, UK, Espanha
-- Glassmorphism UI com toast notifications
-- 100% Local-First — nenhum dado sai do browser
-
----
-
-### 🌍 [Sistemas Distribuídos](https://github.com/PedroSousa-dev13/Sistemas_Distribuidos)
-> Sistema de monitorização ambiental urbana com arquitetura cliente-servidor
-
-![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET-5C2D91?style=flat-square&logo=dotnet&logoColor=white)
-
-- Comunicação TCP/IP com serialização JSON
-- Padrão produtor-consumidor com BlockingCollection
-- Mutex e sincronização thread-safe
-- 8 tipos de dados ambientais suportados
+- 135 commits | Projeto de Licenciatura UTAD
 
 ---
 
@@ -96,16 +69,44 @@
 
 ---
 
-### ⚙️ [TelemetryCore API](https://github.com/PedroSousa-dev13/TelemetryCore-API)
-> API REST para gestão de sensores e leituras de sensores (projeto de aprendizagem FastAPI)
+### 🖥️ [API_Verifier](https://github.com/PedroSousa-dev13/API_Verifier)
+> App desktop em Rust (egui) que valida se modelos de IA de vários providers estão realmente a funcionar com a chave — não apenas listados em `/models`
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
+![egui](https://img.shields.io/badge/egui-ef4444?style=flat-square&logo=rust&logoColor=white)
 
-- CRUD de sensores e leituras
-- Paginação, filtros e estatísticas
-- Validação com Pydantic + SQLAlchemy
+- Providers: NVIDIA NIM, OpenRouter, OpenAI, Anthropic e endpoints OpenAI-compatíveis
+- Probe com `max_tokens: 1`, concorrência configurável
+- Tabela com modelo | status | latência | erro
+- Histórico em SQLite + alertas desktop em mudanças de status
+- Exportação CSV/JSON
+
+---
+
+### 🌍 [Sistemas Distribuídos](https://github.com/PedroSousa-dev13/Sistemas_Distribuidos)
+> Sistema de monitorização ambiental urbana com arquitetura cliente-servidor
+
+![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET-5C2D91?style=flat-square&logo=dotnet&logoColor=white)
+
+- Comunicação TCP/IP com serialização JSON
+- Padrão produtor-consumidor com BlockingCollection
+- Mutex e sincronização thread-safe
+- 14 testes unitários + 8 tipos de dados ambientais suportados
+
+---
+
+### 🛡️ [LexGuard-AI](https://github.com/PedroSousa-dev13/LexGuard-AI)
+> Extensão de browser ultra-premium para proteção de privacidade com IA
+
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+
+- Sanitização automática de dados sensíveis (PII, financeiros, jurídicos)
+- Suporte global: Portugal, Brasil, USA, UK, Espanha
+- Glassmorphism UI com toast notifications
+- 100% Local-First — nenhum dado sai do browser
 
 ---
 
@@ -122,17 +123,16 @@
 
 ---
 
-### 🖥️ [API_Verifier](https://github.com/PedroSousa-dev13/API_Verifier)
-> App desktop em Rust (egui) que valida se modelos de IA de vários providers estão realmente a funcionar com a chave — não apenas listados em `/models`
+### ⚙️ [TelemetryCore API](https://github.com/PedroSousa-dev13/TelemetryCore-API)
+> API REST para gestão de sensores e leituras de sensores (projeto de aprendizagem FastAPI)
 
-![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
-![egui](https://img.shields.io/badge/egui-ef4444?style=flat-square&logo=rust&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 
-- Providers: NVIDIA NIM, OpenRouter, OpenAI, Anthropic e endpoints OpenAI-compatíveis
-- Probe com `max_tokens: 1`, concorrência configurável
-- Tabela com modelo | status | latência | erro
-- Histórico em SQLite + alertas desktop em mudanças de status
-- Exportação CSV/JSON
+- CRUD de sensores e leituras
+- Paginação, filtros e estatísticas
+- Validação com Pydantic + SQLAlchemy
 
 ---
 

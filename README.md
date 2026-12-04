@@ -2,11 +2,11 @@
   <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="300"/>
 </p>
 
-# Olá, sou o Pedro Sousa 👋 · [Meu Portfolio](https://pedrosousa-dev13.github.io/meu_portfolio/)
+# Olá, sou o Pedro Sousa 👋 · [Meu Portfolio](https://pedrosousa-dev13.github.io/projeto-meu-portfolio/)
 
 ### Engenheiro Informático | Backend Developer | Portugal
 
-🔭 **Último projeto concluído:** [API_Verifier](https://github.com/PedroSousa-dev13/API_Verifier) — Ferramenta de validação de modelos LLM em plataformas com catálogos extensos: analisa quais os modelos respondem efetivamente e identifica os que estão listados mas não podem ser utilizados
+🔭 **Último projeto concluído:** [API_Verifier](https://github.com/PedroSousa-dev13/ferramentas-api-verifier) — Ferramenta de validação de modelos LLM em plataformas com catálogos extensos: analisa quais os modelos respondem efetivamente e identifica os que estão listados mas não podem ser utilizados
 🌱 **A aprender:** Java, FastAPI, Machine Learning
 💡 **Interesses:** Backend Development e futuramente Full-Stack Development
 
@@ -55,7 +55,7 @@
 
 ---
 
-### 📚 [Livraria Online](https://github.com/PedroSousa-dev13/Livraria_Online)
+### 📚 [Livraria Online](https://github.com/PedroSousa-dev13/projeto-livraria-online)
 > Sistema de gestão bibliotecária online com ASP.NET Core Identity
 
 ![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white)
@@ -69,7 +69,7 @@
 
 ---
 
-### 🖥️ [API_Verifier](https://github.com/PedroSousa-dev13/API_Verifier)
+### 🖥️ [API_Verifier](https://github.com/PedroSousa-dev13/ferramentas-api-verifier)
 > App desktop em Rust (egui) que valida se modelos de IA de vários providers estão realmente a funcionar com a chave — não apenas listados em `/models`
 
 ![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
@@ -83,7 +83,7 @@
 
 ---
 
-### 🌍 [Sistemas Distribuídos](https://github.com/PedroSousa-dev13/Sistemas_Distribuidos)
+### 🌍 [Sistemas Distribuídos](https://github.com/PedroSousa-dev13/projeto-sistemas-distribuidos)
 > Sistema de monitorização ambiental urbana com arquitetura cliente-servidor
 
 ![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white)
@@ -123,7 +123,7 @@
 
 ---
 
-### ⚙️ [TelemetryCore API](https://github.com/PedroSousa-dev13/TelemetryCore-API)
+### ⚙️ [TelemetryCore API](https://github.com/PedroSousa-dev13/projeto-telemetrycore-api)
 > API REST para gestão de sensores e leituras de sensores (projeto de aprendizagem FastAPI)
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
@@ -138,7 +138,7 @@
 
 ## 🌐 Outros Projetos
 
-### 🏢 [S&A Soluções Informáticas](https://pedrosousa-dev13.github.io/S-A_SolucoesInformaticas/)
+### 🏢 [S&A Soluções Informáticas](https://pedrosousa-dev13.github.io/projeto-sa-solucoes-informaticas/)
 > Site informativo estático da S&A Soluções Informáticas: apresentação de serviços de assistência técnica, criação de websites e lojas online, com páginas de serviços, processo, contactos, FAQ e política de privacidade. Publicado em GitHub Pages, sem backend nem base de dados — os pedidos são feitos por email.
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
@@ -148,7 +148,7 @@
 
 ---
 
-### 🌐 [ENTRE-O-SER-O-PARECER](https://pedrosousa-dev13.github.io/ENTRE-O-SER-O-PARECER/)
+### 🌐 [ENTRE-O-SER-O-PARECER](https://pedrosousa-dev13.github.io/projeto-entre-o-ser-o-parecer/)
 > Experiência web interativa de paralaxe filosófica: uma viagem pelas camadas da consciência, com retratos de filósofos (Platão, Aristóteles, Descartes, Kant, Nietzsche, entre outros), citações, constelações interativas, efeitos visuais e música. Publicado em GitHub Pages.
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
@@ -157,7 +157,7 @@
 
 ---
 
-### 🤖 [linked_in_auto](https://github.com/PedroSousa-dev13/linked_in_auto)
+### 🤖 [linked_in_auto](https://github.com/PedroSousa-dev13/ferramentas-linked-in-auto)
 > App desktop nativa em Rust (egui) para candidaturas **Easy Apply** no LinkedIn, com browser real controlado por CDP: pesquisas por país/cidade/palavras-chave, fila com navegação por teclado, CV em PDF anexado via DOM, dry-run, limites diários e exportação CSV/JSON.
 
 ![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
@@ -166,7 +166,7 @@
 ---
 
 ### 🎮 Projetos de aprendizagem
-[Snake Game](https://github.com/PedroSousa-dev13/Snake_Game) · [Memory Game](https://github.com/PedroSousa-dev13/Memory-Game) · [To-Do List](https://github.com/PedroSousa-dev13/To-Do-List)
+[Snake Game](https://github.com/PedroSousa-dev13/projeto-snake-game) · [Memory Game](https://github.com/PedroSousa-dev13/projeto-memory-game) · [To-Do List](https://github.com/PedroSousa-dev13/projeto-to-do-list)
 
 ---
 

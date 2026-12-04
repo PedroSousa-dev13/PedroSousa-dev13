@@ -110,7 +110,7 @@
 
 ---
 
-### 🌐 [Meu Portfolio](https://github.com/PedroSousa-dev13/meu_portfolio)
+### 🌐 [Meu Portfolio](https://github.com/PedroSousa-dev13/projeto-meu-portfolio)
 > Portfolio pessoal (Next.js, TypeScript, Tailwind) publicado em GitHub Pages
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)

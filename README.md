@@ -6,7 +6,7 @@
 
 ### Engenheiro Informático | Backend Developer | Portugal
 
-🔭 **Último projeto concluído:** [API_Verifier](https://github.com/PedroSousa-dev13/ferramentas-api-verifier) — Ferramenta de validação de modelos LLM em plataformas com catálogos extensos: analisa quais os modelos respondem efetivamente e identifica os que estão listados mas não podem ser utilizados
+🔭 **Último projeto concluído:** [CodeQuest](https://github.com/PedroSousa-dev13/projeto-leetcode) — App desktop gamificada e offline para aprender a programar em Python, Java, C#, C++ e Rust: 2 910 questões de teoria e 301 problemas com juiz local, XP, badges e progresso em SQLite
 🌱 **A aprender:** Java, FastAPI, Machine Learning
 💡 **Interesses:** Backend Development e futuramente Full-Stack Development
 
@@ -52,6 +52,19 @@
 - Deteção automática de anomalias com Isolation Forest
 - Simulador avançado com 8 perfis de motociclos
 - 135 commits | Projeto de Licenciatura UTAD
+
+---
+
+### 🎮 [CodeQuest](https://github.com/PedroSousa-dev13/projeto-leetcode)
+> App desktop em C# (WPF) para aprender a programar sozinho — 100% offline e gamificada
+
+![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET-5C2D91?style=flat-square&logo=dotnet&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-07405E?style=flat-square&logo=sqlite&logoColor=white)
+
+- Python, Java, C#, C++ e Rust: 2 910 questões de teoria + 301 problemas com juiz local
+- XP, níveis, streaks, badges e progresso persistido em SQLite
+- Release versionada por tag (SemVer) com CI e instalador automatizados
 
 ---
 
@@ -162,6 +175,32 @@
 
 ![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
 ![egui](https://img.shields.io/badge/egui-e64444?style=flat-square)
+
+---
+
+### 🎄 [Natal na Vice](https://pedrosousa-dev13.github.io/Landing_Page_Natal/)
+> Landing page cinematográfica (Next.js) com estética GTA 6 × Natal: parallax de scroll e de rato, skyline com outdoors de neon, neve em canvas, countdown ao evento e galeria. Publicada em GitHub Pages.
+
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+
+---
+
+### ⚔️ [Berserk — Entre o destino e a vontade](https://pedrosousa-dev13.github.io/berserk_landing_page/)
+> Landing page de tributo editorial a Berserk em HTML/CSS/JS puro — tema escuro, tipografia serifada, secções sobre a obra, as personagens e os temas. Publicada em GitHub Pages.
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+
+---
+
+### 🎵 [Transfer Playlist](https://github.com/PedroSousa-dev13/inativo-transfer-playlist) *(inativo)*
+> App desktop em Rust + Tauri que transfere playlists entre YouTube e Spotify nos dois sentidos — tokens no keyring do sistema, correspondência inteligente de faixas, lotes e modo dry-run.
+
+![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
+![Tauri](https://img.shields.io/badge/Tauri-FFC131?style=flat-square&logo=tauri&logoColor=black)
 
 ---
 

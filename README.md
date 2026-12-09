@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="300"/>
+  <img src="assets/coding_berserk.gif" width="300" alt="Programar em C# ao lado de arte manga Berserk"/>
 </p>
 
 # Olá, sou o Pedro Sousa 👋 · [Meu Portfolio](https://pedrosousa-dev13.github.io/projeto-meu-portfolio/)

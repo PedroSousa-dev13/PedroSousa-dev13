@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/itachi_coding.gif" width="300" alt="Programar em C# ao lado de arte manga ninja com olhos vermelhos e corvos"/>
+  <img src="assets/itachi_coding_2x.gif" width="100%" alt="Programar em C# ao lado de arte manga ninja com olhos vermelhos e corvos"/>
 </p>
 
 # Olá, sou o Pedro Sousa 👋 · [Meu Portfolio](https://pedrosousa-dev13.github.io/projeto-meu-portfolio/)

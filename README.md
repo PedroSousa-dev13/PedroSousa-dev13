@@ -6,7 +6,7 @@
 
 ### Engenheiro Informático | Backend Developer | Portugal
 
-🔭 **Mais recente:** [CodeQuest](https://github.com/PedroSousa-dev13/projeto-leetcode) v1.5.1 e [CensuraAi](https://github.com/PedroSousa-dev13/CensuraAi) v3.0.0 — uma app desktop gamificada para aprender a programar e uma extensão de browser que protege dados sensíveis antes de os enviar para serviços de IA
+🔭 **Projeto principal:** [CensuraAi](https://github.com/PedroSousa-dev13/CensuraAi) v3.0.0 — extensão de browser que protege dados sensíveis antes de os enviar para serviços de IA · **Também recente:** [CodeQuest](https://github.com/PedroSousa-dev13/projeto-leetcode) v1.5.1 — app desktop gamificada para aprender a programar
 🌱 **A aprofundar:** Rust (egui/Tauri), arquitetura distribuída (RabbitMQ, Docker Compose) e Machine Learning aplicado a telemetria
 💡 **Interesses:** Backend Development, ferramentas desktop, privacidade Local-First e futuramente Full-Stack Development
 
@@ -61,6 +61,20 @@
 ---
 
 ## 📌 Projetos em Destaque
+
+### 🛡️ [CensuraAi](https://github.com/PedroSousa-dev13/CensuraAi) *(principal)*
+> Extensão de browser que protege a privacidade quando conversas com serviços de IA (ChatGPT, Gemini, Claude, Copilot e outros)
+
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+
+- Mascara dados pessoais, moradas, documentos, dados bancários, chaves e informações de saúde antes do envio
+- Marcadores por categoria mantêm o contexto; a resposta pode ser revelada com um clique
+- Funciona em qualquer site, com painel de métricas diárias e 100% Local-First
+- Release v3.0.0
+
+---
 
 ### 🏍️ [MotoGuard IoT](https://github.com/PedroSousa-dev13/Moto-Guard-IoT)
 > Sistema completo de IoT para monitorização em tempo real de motociclos com Machine Learning
@@ -229,20 +243,6 @@
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-
----
-
-### 🛡️ [CensuraAi](https://github.com/PedroSousa-dev13/CensuraAi)
-> Extensão de browser que mascara dados sensíveis (pessoais, financeiros, jurídicos e de saúde) antes de os enviar para serviços de IA — 100% local-first, com marcadores por categoria e revelação na resposta. Release v3.0.0.
-
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-
----
-
-### 🛡️ LexGuard-AI *(privado)*
-> Extensão de browser para proteção de privacidade com IA — sanitização de dados sensíveis e interface Local-First. O repositório é privado; a evolução pública deste trabalho é o [CensuraAi](https://github.com/PedroSousa-dev13/CensuraAi).
 
 ---
 

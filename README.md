@@ -54,9 +54,9 @@
 
 ### Apps
 
-| [![CodeQuest](https://img.shields.io/badge/CodeQuest-v1.5.1-239120?style=for-the-badge&logo=csharp&logoColor=white)](https://github.com/PedroSousa-dev13/projeto-leetcode) | [![Farol](https://img.shields.io/badge/Farol-v0.2.1-000000?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/PedroSousa-dev13/ferramentas-api-verifier) | [![LinkedIn Auto](https://img.shields.io/badge/LinkedIn_Auto-v0.1.0-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://github.com/PedroSousa-dev13/ferramentas-linked-in-auto) |
+| [<img src="assets/apps/codequest.png" width="80" alt="Ícone do CodeQuest"/>](https://github.com/PedroSousa-dev13/projeto-leetcode) | [<img src="assets/apps/farol.png" width="80" alt="Ícone do Farol"/>](https://github.com/PedroSousa-dev13/ferramentas-api-verifier) | [<img src="assets/apps/linkedin-auto.png" width="80" alt="Ícone do LinkedIn Auto"/>](https://github.com/PedroSousa-dev13/ferramentas-linked-in-auto) |
 |:---:|:---:|:---:|
-| Aprender a programar a jogar — 100% offline | Valida se os modelos de IA respondem com a tua chave | Candidaturas Easy Apply com browser controlado por CDP |
+| **CodeQuest** v1.5.1 — aprender a programar a jogar, 100% offline | **Farol** v0.2.1 — valida se os modelos de IA respondem com a tua chave | **LinkedIn Auto** v0.1.0 — candidaturas Easy Apply com browser controlado por CDP |
 
 ---
 

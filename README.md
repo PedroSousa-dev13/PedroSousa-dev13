@@ -6,9 +6,9 @@
 
 ### Engenheiro Informático | Backend Developer | Portugal
 
-🔭 **Último projeto concluído:** [CodeQuest](https://github.com/PedroSousa-dev13/projeto-leetcode) — App desktop gamificada e offline para aprender a programar em Python, Java, C#, C++ e Rust: 2 910 questões de teoria e 301 problemas com juiz local, XP, badges e progresso em SQLite
-🌱 **A aprender:** Java, FastAPI, Machine Learning
-💡 **Interesses:** Backend Development e futuramente Full-Stack Development
+🔭 **Mais recente:** [CodeQuest](https://github.com/PedroSousa-dev13/projeto-leetcode) v1.5.1 e [CensuraAi](https://github.com/PedroSousa-dev13/CensuraAi) v3.0.0 — uma app desktop gamificada para aprender a programar e uma extensão de browser que protege dados sensíveis antes de os enviar para serviços de IA
+🌱 **A aprofundar:** Rust (egui/Tauri), arquitetura distribuída (RabbitMQ, Docker Compose) e Machine Learning aplicado a telemetria
+💡 **Interesses:** Backend Development, ferramentas desktop, privacidade Local-First e futuramente Full-Stack Development
 
 ---
 
@@ -19,21 +19,44 @@
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
 ### Frameworks & Ferramentas
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 ![.NET](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=dotnet&logoColor=white)
-![ASP.NET](https://img.shields.io/badge/ASP.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![egui](https://img.shields.io/badge/egui-ef4444?style=for-the-badge&logo=rust&logoColor=white)
+![Tauri](https://img.shields.io/badge/Tauri-FFC131?style=for-the-badge&logo=tauri&logoColor=black)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoft-sql-server&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white)
+![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white)
+![xUnit](https://img.shields.io/badge/xUnit-tests-5C2D91?style=for-the-badge)
+![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
 
 ### IoT & Machine Learning
 ![MQTT](https://img.shields.io/badge/MQTT-660066?style=for-the-badge&logo=mqtt&logoColor=white)
 ![InfluxDB](https://img.shields.io/badge/InfluxDB-22ADF1?style=for-the-badge&logo=influxdb&logoColor=white)
+![Socket.IO](https://img.shields.io/badge/Socket.IO-010101?style=for-the-badge&logo=socket.io&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
+
+### Apps
+
+| [![CodeQuest](https://img.shields.io/badge/CodeQuest-v1.5.1-239120?style=for-the-badge&logo=csharp&logoColor=white)](https://github.com/PedroSousa-dev13/projeto-leetcode) | [![Farol](https://img.shields.io/badge/Farol-v0.2.1-000000?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/PedroSousa-dev13/ferramentas-api-verifier) | [![LinkedIn Auto](https://img.shields.io/badge/LinkedIn_Auto-v0.1.0-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://github.com/PedroSousa-dev13/ferramentas-linked-in-auto) |
+|:---:|:---:|:---:|
+| Aprender a programar a jogar — 100% offline | Valida se os modelos de IA respondem com a tua chave | Candidaturas Easy Apply com browser controlado por CDP |
 
 ---
 
@@ -48,10 +71,10 @@
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 
-- Dashboard em tempo real com WebSocket (Socket.IO)
-- Deteção automática de anomalias com Isolation Forest
-- Simulador avançado com 8 perfis de motociclos
-- 135 commits | Projeto de Licenciatura UTAD
+- Dashboard em tempo real com WebSocket (Socket.IO) e dados em InfluxDB
+- Deteção automática de anomalias com Isolation Forest e classificação de viagens
+- Simulador avançado com 8 perfis de motociclos e importação de rotas GPX
+- 135 commits | Projeto de Licenciatura UTAD (2025/2026)
 
 ---
 
@@ -62,9 +85,50 @@
 ![.NET](https://img.shields.io/badge/.NET-5C2D91?style=flat-square&logo=dotnet&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-07405E?style=flat-square&logo=sqlite&logoColor=white)
 
-- Python, Java, C#, C++ e Rust: 2 910 questões de teoria + 301 problemas com juiz local
-- XP, níveis, streaks, badges e progresso persistido em SQLite
-- Release versionada por tag (SemVer) com CI e instalador automatizados
+- Python, C#, Java, C++, Rust e PHP: 5 220 questões de teoria e 485 problemas com juiz local
+- 13 percursos de frameworks (49 exercícios) e 12 lições guiadas com índice
+- XP, níveis, streaks, badges e progresso persistido em SQLite, com backup importável
+- Releases SemVer (v1.5.1), CI e instalador automatizados
+
+---
+
+### 🖥️ [API_Verifier / Farol](https://github.com/PedroSousa-dev13/ferramentas-api-verifier)
+> App desktop em Rust (egui) que valida se modelos de IA de vários providers estão realmente a funcionar com a chave — não apenas listados em `/models`
+
+![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
+![egui](https://img.shields.io/badge/egui-ef4444?style=flat-square&logo=rust&logoColor=white)
+
+- Providers: NVIDIA NIM, OpenRouter, OpenAI, Anthropic e endpoints OpenAI-compatíveis
+- Probe com `max_tokens: 1`, concorrência configurável
+- Tabela com modelo | status | latência | erro
+- Histórico em SQLite + alertas desktop em mudanças de status
+- Exportação CSV/JSON | Release v0.2.1
+
+---
+
+### 🤖 [linked_in_auto](https://github.com/PedroSousa-dev13/ferramentas-linked-in-auto)
+> App desktop nativa em Rust (egui) para candidaturas **Easy Apply** no LinkedIn, com browser real controlado por CDP
+
+![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
+![egui](https://img.shields.io/badge/egui-e64444?style=flat-square)
+
+- Pesquisas por país/cidade/palavras-chave e fila com navegação por teclado
+- CV em PDF anexado via DOM, dry-run e limites diários
+- Exportação CSV/JSON | Release v0.1.0
+
+---
+
+### 🌍 [Sistemas Distribuídos](https://github.com/PedroSousa-dev13/projeto-sistemas-distribuidos)
+> Sistema de monitorização ambiental urbana com microserviços em C# .NET 9 e Python
+
+![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=flat-square&logo=rabbitmq&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+
+- Gateway TCP e mensageria AMQP com RabbitMQ, com pré-processamento e análise em HTTP
+- Persistência em SQLite, dashboard web e orquestração completa com Docker Compose
+- Testes automatizados com xUnit/Moq e pytest
 
 ---
 
@@ -79,47 +143,6 @@
 - Sistema de multas e faturação com PDF
 - 156 testes unitários (xUnit + Moq)
 - Roles: Admin, Bibliotecário, User
-
----
-
-### 🖥️ [API_Verifier](https://github.com/PedroSousa-dev13/ferramentas-api-verifier)
-> App desktop em Rust (egui) que valida se modelos de IA de vários providers estão realmente a funcionar com a chave — não apenas listados em `/models`
-
-![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
-![egui](https://img.shields.io/badge/egui-ef4444?style=flat-square&logo=rust&logoColor=white)
-
-- Providers: NVIDIA NIM, OpenRouter, OpenAI, Anthropic e endpoints OpenAI-compatíveis
-- Probe com `max_tokens: 1`, concorrência configurável
-- Tabela com modelo | status | latência | erro
-- Histórico em SQLite + alertas desktop em mudanças de status
-- Exportação CSV/JSON
-
----
-
-### 🌍 [Sistemas Distribuídos](https://github.com/PedroSousa-dev13/projeto-sistemas-distribuidos)
-> Sistema de monitorização ambiental urbana com arquitetura cliente-servidor
-
-![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET-5C2D91?style=flat-square&logo=dotnet&logoColor=white)
-
-- Comunicação TCP/IP com serialização JSON
-- Padrão produtor-consumidor com BlockingCollection
-- Mutex e sincronização thread-safe
-- 14 testes unitários + 8 tipos de dados ambientais suportados
-
----
-
-### 🛡️ [LexGuard-AI](https://github.com/PedroSousa-dev13/LexGuard-AI)
-> Extensão de browser ultra-premium para proteção de privacidade com IA
-
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-
-- Sanitização automática de dados sensíveis (PII, financeiros, jurídicos)
-- Suporte global: Portugal, Brasil, USA, UK, Espanha
-- Glassmorphism UI com toast notifications
-- 100% Local-First — nenhum dado sai do browser
 
 ---
 
@@ -149,7 +172,28 @@
 
 ---
 
+### 🧠 [Avaliador de Personalidade](https://github.com/PedroSousa-dev13/avaliador_personalidade)
+> App desktop em C# (WPF/MVVM) para aplicação e interpretação de instrumentos de personalidade IPIP
+
+![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET-5C2D91?style=flat-square&logo=dotnet&logoColor=white)
+
+- Baterias IPIP-50 e IPIP-NEO-120 (domínios Big Five e facetas), em PT/EN
+- Escoring com percentis, alfa de Cronbach, índice de confiança e relatório interpretativo
+- Sessões retomáveis em `%APPDATA%` e testes de domínio
+
+---
+
 ## 🌐 Outros Projetos
+
+### 🎵 [Metal Beasts (my_bands)](https://github.com/PedroSousa-dev13/my_bands)
+> Parede digital dos meus catorze discos favoritos: carrossel de capas reais, página por álbum com a sua história, linha do tempo de 1984 a 2025 e números da coleção. React + TypeScript + Tailwind, com testes Vitest e deploy em GitHub Pages.
+
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+
+---
 
 ### 🏢 [S&A Soluções Informáticas](https://pedrosousa-dev13.github.io/projeto-sa-solucoes-informaticas/)
 > Site informativo estático da S&A Soluções Informáticas: apresentação de serviços de assistência técnica, criação de websites e lojas online, com páginas de serviços, processo, contactos, FAQ e política de privacidade. Publicado em GitHub Pages, sem backend nem base de dados — os pedidos são feitos por email.
@@ -167,14 +211,6 @@
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-
----
-
-### 🤖 [linked_in_auto](https://github.com/PedroSousa-dev13/ferramentas-linked-in-auto)
-> App desktop nativa em Rust (egui) para candidaturas **Easy Apply** no LinkedIn, com browser real controlado por CDP: pesquisas por país/cidade/palavras-chave, fila com navegação por teclado, CV em PDF anexado via DOM, dry-run, limites diários e exportação CSV/JSON.
-
-![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
-![egui](https://img.shields.io/badge/egui-e64444?style=flat-square)
 
 ---
 
@@ -196,11 +232,17 @@
 
 ---
 
-### 🎵 [Transfer Playlist](https://github.com/PedroSousa-dev13/inativo-transfer-playlist) *(inativo)*
-> App desktop em Rust + Tauri que transfere playlists entre YouTube e Spotify nos dois sentidos — tokens no keyring do sistema, correspondência inteligente de faixas, lotes e modo dry-run.
+### 🛡️ [CensuraAi](https://github.com/PedroSousa-dev13/CensuraAi)
+> Extensão de browser que mascara dados sensíveis (pessoais, financeiros, jurídicos e de saúde) antes de os enviar para serviços de IA — 100% local-first, com marcadores por categoria e revelação na resposta. Release v3.0.0.
 
-![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
-![Tauri](https://img.shields.io/badge/Tauri-FFC131?style=flat-square&logo=tauri&logoColor=black)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+
+---
+
+### 🛡️ LexGuard-AI *(privado)*
+> Extensão de browser para proteção de privacidade com IA — sanitização de dados sensíveis e interface Local-First. O repositório é privado; a evolução pública deste trabalho é o [CensuraAi](https://github.com/PedroSousa-dev13/CensuraAi).
 
 ---
 
@@ -214,8 +256,6 @@
 <div align="center">
 
 [![Total de Contribuições](https://streak-stats.demolab.com?user=PedroSousa-dev13&theme=dark&locale=pt_BR&hide_current_streak=true&hide_longest_streak=true)](https://streak-stats.demolab.com)
-
-[![GitHub Readme Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=PedroSousa-dev13&theme=react-dark&hide_border=true)](https://github-readme-activity-graph.vercel.app)
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=PedroSousa-dev13&layout=compact&theme=dark&hide_border=true)
 

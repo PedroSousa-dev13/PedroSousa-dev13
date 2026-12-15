@@ -200,7 +200,7 @@
 
 ## 🌐 Outros Projetos
 
-### 🎵 [Metal Beasts (my_bands)](https://github.com/PedroSousa-dev13/my_bands)
+### 🎵 [Metal Beasts](https://github.com/PedroSousa-dev13/my_bands)
 > Parede digital dos meus catorze discos favoritos: carrossel de capas reais, página por álbum com a sua história, linha do tempo de 1984 a 2025 e números da coleção. React + TypeScript + Tailwind, com testes Vitest e deploy em GitHub Pages.
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)

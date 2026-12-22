@@ -6,7 +6,7 @@
 
 ### Engenheiro Informático | Backend Developer | Portugal
 
-🔭 **Em destaque:** [MotoGuard IoT](https://github.com/PedroSousa-dev13/Moto-Guard-IoT) — monitorização de motociclos em tempo real com IoT e ML · [CensuraAi](https://github.com/PedroSousa-dev13/CensuraAi) v3.0.0 — proteção de dados sensíveis em serviços de IA · [CodeQuest](https://github.com/PedroSousa-dev13/projeto-leetcode) v1.5.1 — app desktop gamificada para aprender a programar
+🔭 **Em destaque:** [PeStal](https://github.com/PedroSousa-dev13/PeStal) v0.5.6 — rig de guitarra com capturas NAM, IRs e amplificadores em paralelo · [MotoGuard IoT](https://github.com/PedroSousa-dev13/Moto-Guard-IoT) — monitorização de motociclos em tempo real com IoT e ML · [CensuraAi](https://github.com/PedroSousa-dev13/CensuraAi) v3.0.0 — proteção de dados sensíveis em serviços de IA · [CodeQuest](https://github.com/PedroSousa-dev13/projeto-leetcode) v1.5.1 — app desktop gamificada para aprender a programar
 🌱 **A aprofundar:** Rust (egui/Tauri), arquitetura distribuída (RabbitMQ, Docker Compose) e Machine Learning aplicado a telemetria
 💡 **Interesses:** Backend Development, ferramentas desktop, privacidade Local-First e futuramente Full-Stack Development
 

@@ -57,7 +57,7 @@
 | [<img src="assets/apps/codequest.png" width="80" alt="Ícone do CodeQuest"/>](https://github.com/PedroSousa-dev13/projeto-leetcode) | [<img src="assets/apps/farol.png" width="80" alt="Ícone do Farol"/>](https://github.com/PedroSousa-dev13/ferramentas-api-verifier) | [<img src="assets/apps/linkedin-auto.png" width="80" alt="Ícone do LinkedIn Auto"/>](https://github.com/PedroSousa-dev13/ferramentas-linked-in-auto) |
 |:---:|:---:|:---:|
 | **CodeQuest** v1.5.1 — aprender a programar a jogar, 100% offline | **Farol** v0.2.1 — valida se os modelos de IA respondem com a tua chave | **LinkedIn Auto** v0.1.0 — candidaturas Easy Apply com browser controlado por CDP |
-| [<img src="assets/apps/pestal.png" width="80" alt="Ícone do PeStal"/>](https://gitlab.com/pedrosousa-dev13/pessoal/pestal) | | |
+| [<img src="assets/apps/pestal.png" width="80" alt="Ícone do PeStal"/>](https://github.com/PedroSousa-dev13/PeStal) | | |
 | **PeStal** v0.5.6 — rig de guitarra com capturas NAM, IRs e amplificadores em paralelo | | |
 
 ---

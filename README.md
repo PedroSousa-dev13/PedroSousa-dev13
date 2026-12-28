@@ -6,7 +6,7 @@
 
 ### Engenheiro Informático | Backend Developer | Portugal
 
-🔭 **Em destaque:** [PeStal](https://github.com/PedroSousa-dev13/PeStal) v0.6.0 — rig de guitarra com capturas NAM, IRs e amplificadores em paralelo · [MotoGuard IoT](https://github.com/PedroSousa-dev13/Moto-Guard-IoT) — monitorização de motociclos em tempo real com IoT e ML · [CensuraAi](https://github.com/PedroSousa-dev13/CensuraAi) v3.0.0 — proteção de dados sensíveis em serviços de IA · [CodeQuest](https://github.com/PedroSousa-dev13/projeto-leetcode) v1.5.1 — app desktop gamificada para aprender a programar
+🔭 **Em destaque:** [Cleanarator](https://github.com/PedroSousa-dev13/Cleanarator) v0.2.0-beta.8 — app desktop de limpeza para Windows (desinstalação, temporários, caches de dev e mapa de disco) · [PrintSync](https://github.com/PedroSousa-dev13/printsync) v1.14.2 — captura de ecrã rápida com editor, redação e OCR offline · [PeStal](https://github.com/PedroSousa-dev13/PeStal) v0.6.0 — rig de guitarra com capturas NAM, IRs e amplificadores em paralelo · [MotoGuard IoT](https://github.com/PedroSousa-dev13/Moto-Guard-IoT) — monitorização de motociclos em tempo real com IoT e ML · [CensuraAi](https://github.com/PedroSousa-dev13/CensuraAi) v3.0.0 — proteção de dados sensíveis em serviços de IA · [CodeQuest](https://github.com/PedroSousa-dev13/projeto-leetcode) v1.5.1 — app desktop gamificada para aprender a programar
 🌱 **A aprofundar:** Rust (egui/Tauri), arquitetura distribuída (RabbitMQ, Docker Compose) e Machine Learning aplicado a telemetria
 💡 **Interesses:** Backend Development, ferramentas desktop, privacidade Local-First e futuramente Full-Stack Development
 
@@ -57,12 +57,44 @@
 | [<img src="assets/apps/codequest.png" width="80" alt="Ícone do CodeQuest"/>](https://github.com/PedroSousa-dev13/projeto-leetcode) | [<img src="assets/apps/farol.png" width="80" alt="Ícone do Farol"/>](https://github.com/PedroSousa-dev13/ferramentas-api-verifier) | [<img src="assets/apps/linkedin-auto.png" width="80" alt="Ícone do LinkedIn Auto"/>](https://github.com/PedroSousa-dev13/ferramentas-linked-in-auto) |
 |:---:|:---:|:---:|
 | **CodeQuest** v1.5.1 — aprender a programar a jogar, 100% offline | **Farol** v0.2.1 — valida se os modelos de IA respondem com a tua chave | **LinkedIn Auto** v0.1.0 — candidaturas Easy Apply com browser controlado por CDP |
-| [<img src="assets/apps/pestal.png" width="80" alt="Ícone do PeStal"/>](https://github.com/PedroSousa-dev13/PeStal) | | |
-| **PeStal** v0.6.0 — rig de guitarra com capturas NAM, IRs e amplificadores em paralelo | | |
+| [<img src="assets/apps/pestal.png" width="80" alt="Ícone do PeStal"/>](https://github.com/PedroSousa-dev13/PeStal) | [<img src="assets/apps/cleanarator.png" width="80" alt="Ícone do Cleanarator"/>](https://github.com/PedroSousa-dev13/Cleanarator) | [<img src="assets/apps/printsync.png" width="80" alt="Ícone do PrintSync"/>](https://github.com/PedroSousa-dev13/printsync) |
+| **PeStal** v0.6.0 — rig de guitarra com capturas NAM, IRs e amplificadores em paralelo | **Cleanarator** v0.2.0-beta.8 — limpeza de Windows, caches de dev e mapa de disco | **PrintSync** v1.14.2 — captura de ecrã, edição e OCR offline |
 
 ---
 
 ## 📌 Projetos em Destaque
+
+### 🧹 [Cleanarator](https://github.com/PedroSousa-dev13/Cleanarator)
+> App desktop de limpeza para Windows (Tauri v2 + React/TypeScript): desinstalação guiada, remoção de resíduos, temporários e caches de desenvolvimento, com mapa interativo do disco
+
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
+![Tauri](https://img.shields.io/badge/Tauri-FFC131?style=flat-square&logo=tauri&logoColor=black)
+![Windows](https://img.shields.io/badge/Windows-0078D6?style=flat-square&logo=windows&logoColor=white)
+
+- Desinstalador com deteção de resíduos, seleção múltipla e limpeza forçada por fotografia quando não existe desinstalador oficial
+- Limpeza de temporários, navegadores, Reciclagem e caches de Discord, Steam, VS Code, Chrome, Cargo, npm, Gradle e Docker
+- Análise de disco com mapa de pastas, maiores ficheiros, comparação de varrimentos guardados e cancelamento
+- Developer: comparação de caches globais e de projetos, imagens órfãs do Docker e compactação segura de discos WSL2/Docker
+- Histórico com relatórios de espaço libertado, exportação CSV e instaladores MSI/NSIS (v0.2.0-beta.8)
+
+---
+
+### 📸 [PrintSync](https://github.com/PedroSousa-dev13/printsync)
+> App desktop local-first para captura de ecrã em Windows (C# / WPF, .NET 10): captura instantânea, editor com redação e OCR offline
+
+![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET-5C2D91?style=flat-square&logo=dotnet&logoColor=white)
+![Windows](https://img.shields.io/badge/Windows-0078D6?style=flat-square&logo=windows&logoColor=white)
+
+- Captura de região, janela ou ecrã inteiro com atraso configurável e biblioteca recente indexada em SQLite
+- Editor não destrutivo com anotações, recorte e redação por desfoque, pixelização ou ocultação; metadados EXIF removidos na exportação
+- OCR 100% offline com modelos PP-OCRv5 (RapidOCR/ONNX), fallback para Windows OCR e pesquisa de texto no histórico
+- Atalhos globais, substituição opcional da tecla Print Screen e exportação PNG/JPEG/WebP ou upload HTTP/JSON/S3
+- Copy-to-clipboard direto a partir da seleção e temas claro/escuro · Release v1.14.2
+
+---
 
 ### 🏍️ [MotoGuard IoT](https://github.com/PedroSousa-dev13/Moto-Guard-IoT)
 > Sistema completo de IoT para monitorização em tempo real de motociclos com Machine Learning

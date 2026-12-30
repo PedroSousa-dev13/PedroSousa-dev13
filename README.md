@@ -10,7 +10,9 @@
 🌱 **A aprofundar:** Rust (egui/Tauri), arquitetura distribuída (RabbitMQ, Docker Compose) e Machine Learning aplicado a telemetria
 💡 **Interesses:** Backend Development, ferramentas desktop, privacidade Local-First e futuramente Full-Stack Development
 
----
+<p align="center">
+  <img src="assets/separadores/riff_tech.gif" width="100%" alt="Riff a afiar a guitarra-machado, com faíscas que viram símbolos de código"/>
+</p>
 
 ## 🛠️ Tech Stack
 
@@ -60,7 +62,9 @@
 | [<img src="assets/apps/pestal.png" width="80" alt="Ícone do PeStal"/>](https://github.com/PedroSousa-dev13/PeStal) | [<img src="assets/apps/cleanarator.png" width="80" alt="Ícone do Cleanarator"/>](https://github.com/PedroSousa-dev13/Cleanarator) | [<img src="assets/apps/printsync.png" width="80" alt="Ícone do PrintSync"/>](https://github.com/PedroSousa-dev13/printsync) |
 | **PeStal** v0.6.0 — rig de guitarra com capturas NAM, IRs e amplificadores em paralelo | **Cleanarator** v0.2.0-beta.8 — limpeza de Windows, caches de dev e mapa de disco | **PrintSync** v1.14.2 — captura de ecrã, edição e OCR offline |
 
----
+<p align="center">
+  <img src="assets/separadores/riff_destaque.gif" width="100%" alt="Riff a solar, com a onda de som a chegar aos amplificadores"/>
+</p>
 
 ## 📌 Projetos em Destaque
 
@@ -230,7 +234,9 @@
 - Escoring com percentis, alfa de Cronbach, índice de confiança e relatório interpretativo
 - Sessões retomáveis em `%APPDATA%` e testes de domínio
 
----
+<p align="center">
+  <img src="assets/separadores/riff_outros.gif" width="100%" alt="Riff a correr sobre os telhados à noite"/>
+</p>
 
 ## 🌐 Outros Projetos
 
@@ -283,7 +289,9 @@
 ### 🎮 Projetos de aprendizagem
 [Snake Game](https://github.com/PedroSousa-dev13/projeto-snake-game) · [Memory Game](https://github.com/PedroSousa-dev13/projeto-memory-game) · [To-Do List](https://github.com/PedroSousa-dev13/projeto-to-do-list)
 
----
+<p align="center">
+  <img src="assets/separadores/riff_stats.gif" width="100%" alt="Riff sentado num equalizador a tocar"/>
+</p>
 
 ## 📊 GitHub Stats
 
@@ -301,7 +309,9 @@
 
 **Engenheiro Informático** — Universidade de Trás-os-Montes e Alto Douro (UTAD)
 
----
+<p align="center">
+  <img src="assets/separadores/riff_contacto.gif" width="100%" alt="Riff a lançar uma carta que se crava num poste"/>
+</p>
 
 ## 📫 Contacto
 

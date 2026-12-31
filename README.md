@@ -62,7 +62,7 @@
 | [<img src="assets/apps/pestal.png" width="80" alt="Ícone do PeStal"/>](https://github.com/PedroSousa-dev13/PeStal) | [<img src="assets/apps/cleanarator.png" width="80" alt="Ícone do Cleanarator"/>](https://github.com/PedroSousa-dev13/Cleanarator) | [<img src="assets/apps/printsync.png" width="80" alt="Ícone do PrintSync"/>](https://github.com/PedroSousa-dev13/printsync) |
 | **PeStal** v0.6.0 — rig de guitarra com capturas NAM, IRs e amplificadores em paralelo | **Cleanarator** v0.2.0-beta.8 — limpeza de Windows, caches de dev e mapa de disco | **PrintSync** v1.14.2 — captura de ecrã, edição e OCR offline |
 | [<img src="assets/apps/fretzero.png" width="80" alt="Ícone do FretZero"/>](https://github.com/PedroSousa-dev13/fret_zero_mobile) | | |
-| **FretZero** v1.0.1 — afinador de guitarra e baixo para Android, offline, com APK nas Releases | | |
+| **FretZero** v1.0.1 — afinador de guitarra e baixo para Android, offline| | |
 
 <p align="center">
   <img src="assets/separadores/riff_destaque.gif" width="100%" alt="Riff a solar, com a onda de som a chegar aos amplificadores"/>
